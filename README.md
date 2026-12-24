@@ -2,7 +2,7 @@
 
 I study AI and Computer Engineering at CMKL University in Bangkok and I'm looking for a data science or ML internship for summer 2027.
 
-**What I'm building now:** a [Thai restaurant review analyzer](https://github.com/Satwik-26/thai-review-analyzer) that predicts a review's star rating and tags what the diner complained about. Trained on the public Wongnai corpus of 40,000 reviews. Fine-tuned WangchanBERTa reaches 0.56 macro F1, up from 0.46 for TF-IDF baselines, and F1 on rare 1-star reviews went from 0.34 to 0.61.
+**What I'm building now:** a [Thai restaurant review analyzer](https://github.com/Satwik-26/thai-review-analyzer) that predicts a review's star rating and tags what the diner complained about. Trained on the public Wongnai corpus of 40,000 reviews. Fine-tuned WangchanBERTa reaches 0.55 macro F1, up from 0.46 for TF-IDF baselines, and runs in the browser in a [live demo](https://huggingface.co/spaces/Sat-26/thai-review-analyzer).
 
 **What I work with:** Python, PyTorch, scikit-learn, Hugging Face, PyThaiNLP, SQL, PySpark, BigQuery, JavaScript, React
 
