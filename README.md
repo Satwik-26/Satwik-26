@@ -6,7 +6,7 @@ I study AI and Computer Engineering at CMKL University in Bangkok and I'm lookin
 
 **What I work with:** Python, PyTorch, scikit-learn, Hugging Face, PyThaiNLP, SQL, PySpark, BigQuery, JavaScript, React
 
-**Before this:** ten months at an indie games publisher, planning promotion with market analysis and building small LLM and automation tools for the outreach team.
+**Before this:** ten months at an indie games publisher, planning promotion with market analysis and redesigning the company website with AI's help.
 
 Portfolio: [satwik-singh.vercel.app](https://satwik-singh.vercel.app)
 LinkedIn: [satwik-singh-754250257](https://www.linkedin.com/in/satwik-singh-754250257)
